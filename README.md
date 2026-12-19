@@ -72,6 +72,7 @@ Customers can create and reply to tickets, but only agents can set the group, pr
 **Still open:** 11 (left open on purpose, so the queue looks like a real working day)
 
 ![ticket alerts](images/ticketalert.png)
+
 ![ticket alerts](images/ticketalert2.png)
 
 **Most common category among the tickets I resolved:** Account-Access (4 of 7), which matches what real help desks report: access and password problems are the largest single share of requests.
@@ -98,14 +99,16 @@ A user reported clicking a link in a fake "your mailbox is full" email. I treate
 
 Screenshots are in the [images folder](images/).
 
-| What it shows | Screenshot |
-|---|---|
-| Zammad containers running (`docker compose ps`) | ![Zammad containers running](images/compose-ps.png) |
-| Setup wizard / dashboard | ![Zammad dashboard](images/dashboard.png) |
-| All assigned tickets | ![Assigned tickets](images/assigned.png) |
-| Resolved ticket: account lockout | ![Account lockout ticket](images/lockout-ticket.png) |
-| Escalated ticket: phishing report | ![Phishing escalation](images/phishing-ticket.png) |
+ Zammad containers running (`docker compose ps`)  ![Zammad containers running](images/compose-ps.png) 
 
+ 
+ Setup wizard / dashboard  ![Zammad dashboard](images/dashboard.png) 
+ 
+All assigned tickets  ![Assigned tickets](images/assigned.png) 
+
+ Resolved ticket: account lockout  ![Account lockout ticket](images/lockout-ticket.png) 
+ 
+ Escalated ticket: phishing report  ![Phishing escalation](images/phishing-ticket.png) 
 
 
 ## 9. Limits and what I did not do
